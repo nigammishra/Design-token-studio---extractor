@@ -27,7 +27,7 @@ The project presents a clean and modern interface for exploring design token wor
 <p align="center">
   <img src="./asset/readme/readme2.png"
        alt="TokenForge Website Preview"
-       width="100%">
+       width="300">
 </p>
 
 ## 🛠️ Technologies Used
