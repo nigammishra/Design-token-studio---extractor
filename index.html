@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design token studio & extractor</title>
+  <meta name="description" content="vzw Berkenhof biedt woonondersteuning, dagondersteuning, individuele ondersteuning en werken &amp; leren op maat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#" aria-label="Frontend Ace — Home">
+        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="10" fill="#07031d" />
+          <rect x="7" y="7" width="8" height="8" rx="2.5" fill="#7e63f6" />
+          <rect x="17" y="7" width="8" height="8" rx="2.5" fill="#ffffff" />
+          <rect x="7" y="17" width="8" height="8" rx="2.5" fill="#edf2f8" />
+          <circle cx="21" cy="21" r="4" fill="#7e63f6" />
+        </svg>
+        <span>Frontend Ace</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#features">Features</a></li>
+          <li><a class="site-nav__link" href="#workflow">Workflow</a></li>
+          <li><a class="site-nav__link" href="#export">Export</a></li>
+          <li><a class="site-nav__link" href="#docs">Docs</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-trigger" type="button" popovertarget="mobile-menu" aria-controls="mobile-menu">
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-menu" class="mobile-drawer" popover aria-label="Mobile navigation">
+    <div class="mobile-drawer__header">
+      <span class="type-subheading">Navigation</span>
+      <button class="menu-trigger" type="button" popovertarget="mobile-menu" popovertargetaction="hide">
+        Close
+      </button>
+    </div>
+    <ul class="mobile-drawer__list">
+      <li><a class="mobile-drawer__link" href="#features">Features</a></li>
+      <li><a class="mobile-drawer__link" href="#workflow">Workflow</a></li>
+      <li><a class="mobile-drawer__link" href="#export">Export</a></li>
+      <li><a class="mobile-drawer__link" href="#docs">Docs</a></li>
+    </ul>
+  </nav>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow">Design token studio &amp; extractor</span>
+          <h1 id="hero-title" class="type-display">Extract, refine, and ship design tokens from any live site.</h1>
+          <p class="type-body-lg hero__lead">
+            Inspect any URL to capture colors, typography, spacing, and radii into a structured W3C DTCG schema. Edit scales visually and export production-ready variables in seconds.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#export">Launch studio</a>
+            <a class="btn btn--secondary" href="#features">Explore features</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <svg class="hero__svg" viewBox="0 0 420 340" fill="none" role="img" aria-label="Diagram of design tokens extracted from a webpage into color swatches and type variables">
+            <rect x="24" y="24" width="372" height="292" rx="28" fill="#ffffff" />
+            <rect x="48" y="48" width="324" height="28" rx="14" fill="#edf2f8" />
+            <circle cx="68" cy="62" r="5" fill="#07031d" />
+            <circle cx="84" cy="62" r="5" fill="#7e63f6" />
+            <rect x="104" y="57" width="140" height="10" rx="5" fill="#ffffff" />
+
+            <rect x="48" y="96" width="96" height="96" rx="18" fill="#7e63f6" />
+            <rect x="162" y="96" width="96" height="96" rx="18" fill="#07031d" />
+            <rect x="276" y="96" width="96" height="96" rx="18" fill="#edf2f8" />
+
+            <rect x="64" y="164" width="64" height="10" rx="5" fill="#07031d" />
+            <rect x="178" y="164" width="64" height="10" rx="5" fill="#ffffff" />
+            <rect x="292" y="164" width="64" height="10" rx="5" fill="#5f5f5f" />
+
+            <rect x="48" y="212" width="324" height="80" rx="18" fill="#07031d" />
+            <rect x="68" y="232" width="112" height="12" rx="6" fill="#7e63f6" />
+            <rect x="192" y="232" width="96" height="12" rx="6" fill="#edf2f8" />
+            <rect x="68" y="258" width="168" height="10" rx="5" fill="#edf2f8" fill-opacity="0.45" />
+            <rect x="296" y="236" width="56" height="32" rx="16" fill="#7e63f6" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="section__inner">
+        <header class="section-header">
+          <span class="eyebrow">Core capabilities</span>
+          <h2 id="features-title" class="type-heading">Four steps from live URL to production tokens</h2>
+          <p class="type-body section-header__lead">
+            Audit an existing brand, reverse-engineer a reference interface, or standardize a multi-app system—every extracted value stays clean and traceable.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__media" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <circle cx="16" cy="16" r="9" stroke="#07031d" stroke-width="3.5" />
+                <path d="M23 23L29 29" stroke="#7e63f6" stroke-width="4" stroke-linecap="round" />
+                <circle cx="16" cy="16" r="3" fill="#7e63f6" />
+              </svg>
+            </div>
+            <div class="service-card__body">
+              <h3 class="type-heading-sm">Live site extraction</h3>
+              <p class="type-body service-card__text">
+                Point at any URL or capture directly in Chrome to pull computed colors, font families, type ramps, spacing, shadows, and border radii.
+              </p>
+              <a class="service-card__link type-body-sm" href="#export">Try the extractor</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <rect x="7" y="8" width="22" height="6" rx="3" fill="#07031d" />
+                <rect x="7" y="16" width="16" height="6" rx="3" fill="#7e63f6" />
+                <rect x="7" y="24" width="22" height="6" rx="3" fill="#07031d" />
+              </svg>
+            </div>
+            <div class="service-card__body">
+              <h3 class="type-heading-sm">Schema normalization</h3>
+              <p class="type-body service-card__text">
+                Deduplicate raw values and organize them into primitives, semantic aliases, and component tokens backed by the W3C DTCG specification.
+              </p>
+              <a class="service-card__link type-body-sm" href="#workflow">Inspect token tiers</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M8 12H28M8 24H28" stroke="#07031d" stroke-width="3.5" stroke-linecap="round" />
+                <circle cx="22" cy="12" r="4.5" fill="#7e63f6" />
+                <circle cx="14" cy="24" r="4.5" fill="#7e63f6" />
+              </svg>
+            </div>
+            <div class="service-card__body">
+              <h3 class="type-heading-sm">Visual manipulation</h3>
+              <p class="type-body service-card__text">
+                Remap OKLCH palettes, tighten letter-spacing, test dark-mode pairings, and validate WCAG contrast ratios live on real components.
+              </p>
+              <a class="service-card__link type-body-sm" href="#export">Open visual editor</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M12 13L7 18L12 23M24 13L29 18L24 23" stroke="#07031d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M20 9L16 27" stroke="#7e63f6" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="service-card__body">
+              <h3 class="type-heading-sm">Multi-target export</h3>
+              <p class="type-body service-card__text">
+                Ship clean CSS custom properties, Tailwind v4 theme configs, W3C JSON, or structured DESIGN.md specs ready for your repo and AI tools.
+              </p>
+              <a class="service-card__link type-body-sm" href="#docs">View export formats</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section section--surface" aria-labelledby="workflow-title">
+      <div class="section__inner about-layout">
+        <header class="section-header">
+          <span class="eyebrow">Built for systems craft</span>
+          <h2 id="workflow-title" class="type-heading-lg">One source of truth across design, code, and AI.</h2>
+          <p class="type-body-lg section-header__lead">
+            Keep engineers, designers, and coding agents aligned with deterministic token files instead of scattered hex codes and guesswork.
+          </p>
+        </header>
+
+        <div class="pillars">
+          <article class="pillar">
+            <h3 class="type-subheading">Perceptual color math</h3>
+            <p class="type-body pillar__text">
+              Convert scraped hex and RGB values into OKLCH automatically so palettes stay balanced across light and dark surfaces.
+            </p>
+          </article>
+          <article class="pillar">
+            <h3 class="type-subheading">Zero vendor lock-in</h3>
+            <p class="type-body pillar__text">
+              Every workspace exports standard W3C Design Tokens JSON that drops straight into Git, Style Dictionary, or plain CSS.
+            </p>
+          </article>
+          <article class="pillar">
+            <h3 class="type-subheading">AI-ready handoff</h3>
+            <p class="type-body pillar__text">
+              Generate concise DESIGN.md references alongside your stylesheets so LLM coding tools follow your exact typography and roles.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="export" class="section section--dark" aria-labelledby="export-title">
+      <div class="section__inner cta-panel">
+        <div class="cta-panel__copy">
+          <span class="eyebrow">Ready in your browser</span>
+          <h2 id="export-title" class="type-heading">Turn any reference into a reusable design system.</h2>
+          <p class="type-body cta-panel__lead">
+            Install the browser extension or open the web studio to capture your first site, edit tokens visually, and export clean code—no account required.
+          </p>
+        </div>
+        <div class="cta-panel__actions">
+          <a class="btn btn--primary" href="#docs">Start extracting free</a>
+          <a class="btn btn--on-dark" href="#docs">Install Chrome extension</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="docs" class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__col">
+        <span class="brand">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="10" fill="#07031d" />
+            <rect x="7" y="7" width="8" height="8" rx="2.5" fill="#7e63f6" />
+            <rect x="17" y="7" width="8" height="8" rx="2.5" fill="#ffffff" />
+            <rect x="7" y="17" width="8" height="8" rx="2.5" fill="#edf2f8" />
+            <circle cx="21" cy="21" r="4" fill="#7e63f6" />
+          </svg>
+          <span>Frontend Ace</span>
+        </span>
+        <p class="type-body-sm">
+          Extract, normalize, and export W3C DTCG design tokens from the live web.
+        </p>
+      </div>
+
+      <div class="site-footer__col">
+        <h2 class="site-footer__heading">Product</h2>
+        <ul class="site-footer__list type-body-sm">
+          <li><a class="site-footer__link" href="#features">Chrome extension</a></li>
+          <li><a class="site-footer__link" href="#features">Visual token studio</a></li>
+          <li><a class="site-footer__link" href="#workflow">W3C DTCG schema</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <h2 class="site-footer__heading">Export &amp; Docs</h2>
+        <ul class="site-footer__list type-body-sm">
+          <li><a class="site-footer__link" href="#export">CSS &amp; Tailwind v4</a></li>
+          <li><a class="site-footer__link" href="#export">DESIGN.md exporter</a></li>
+          <li><a class="site-footer__link" href="#workflow">JSON &amp; CLI reference</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__meta type-body-sm">
+      <span>&copy; 2026 Frontend Ace</span>
+      <span>Privacy &amp; open standards</span>
+    </div>
+  </footer>
+<!-- <script>
+    const drawer = document.getElementById(mobile-menu);
+    const closeDrawer = () = {
+      if (drawer.matches(popover-open)) {
+        drawer.hidePopover();
+      }
+    };
+
+    drawer.querySelectorAll(a).forEach((link) = {
+      link.addEventListener(click, closeDrawer);
+    });
+</script> -->
+</body>
+</html>
