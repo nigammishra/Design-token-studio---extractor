@@ -107,3 +107,7 @@ Frontend Developer | Creative Web Designer
 ⭐ If you like this project, consider giving it a star on GitHub!
 
 **Built with creativity and passion by Nigam Mishra.**
+
+<p align="center">
+  <b>Made with ❤️ by Nigam Mishra</b>
+</p>
